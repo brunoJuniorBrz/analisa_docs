@@ -1,0 +1,4 @@
+logs/app.log
+relatorios_gerados/*.pdf
+__pycache__/
+*.pyc
